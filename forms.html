@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="header">
+        <h1>Table&Form</h1>
+    </div>
+    <div id="nav">
+        <a href="index.html">Task1</a>
+        <a href="task2.html">Task2</a>
+        <a href="forms.html">Task3</a>
+        <a href="#">Task4</a>
+    </div>
+      <table>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Sabina</td>
+      <td>Math</td>
+      <td>A</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Makpal</td>
+      <td>English</td>
+      <td>B+</td>
+    </tr>
+    <tr>
+      <td>Alina</td>
+      <td>History</td>
+      <td>A-</td>
+    </tr>
+    <tr>
+      <td>Malika</td>
+      <td>Science</td>
+      <td>B</td>
+    </tr>
+  </table>
+  <div class="formcontainer">
+    <h2>Feedback Form</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="role">Role:</label>
+      <select id="role" name="role">
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label>Do you like this course?</label>
+      <div class="radio">
+        <label for="yes">Yes</label>
+        <input type="radio" id="yes" name="like" value="yes">
+        <label for="no">No</label>
+        <input type="radio" id="no" name="like" value="no">
+      </div>
+      <label for="comments">Comments:</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+      <button type="submit" id="submit-btn">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
